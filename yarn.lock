@@ -1682,10 +1682,10 @@
     webpack-cli "^5.1.4"
     webpack-dev-server "^4.15.1"
 
-"@pretty-chitty/core@^2.4.2":
-  version "2.4.2"
-  resolved "https://registry.yarnpkg.com/@pretty-chitty/core/-/core-2.4.2.tgz#579f76c5bbf5b930eb9a80bbd7411d653ecdd2f7"
-  integrity sha512-5WGMXipFYXGD+r8Pn/+OLyCZ6odvHQDM9Rx4KmgmyyOCQnvp6OExMchUxp8ZZzH5Ckj3JiQkzZnACxZyHNDeZA==
+"@pretty-chitty/core@^2.4.3":
+  version "2.4.3"
+  resolved "https://registry.yarnpkg.com/@pretty-chitty/core/-/core-2.4.3.tgz#c212e1065791869557560bdcbc642b1afd13dc33"
+  integrity sha512-sjOR0QKl/dJQulIexrTTCqHW3W613IjWhmo3QoOMTlZmYvcBZ64PRd1W7wzpjhKBYjCPkmxlKeu3PdLBKUJ7bQ==
   dependencies:
     "@egjs/hammerjs" "^2.0.17"
     "@emotion/react" "^11.11.0"
