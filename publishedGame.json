@@ -22,8 +22,8 @@
       "currentValue": "secret"
     }
   ],
-  "version": "1.0.11",
-  "coreVersion": "2.4.1",
+  "version": "1.0.12",
+  "coreVersion": "2.4.2",
   "backgroundColor": "#1E1B0D",
   "foregroundColor": "#F4EEDBE6",
   "name": "Indonesia",
@@ -60,6 +60,6 @@
       "requires": []
     }
   ],
-  "webEntry": "https://pretty-chitty.b-cdn.net/indonesia/game.89ec43f9c4f5ea16830f.js",
-  "nodeEntry": "https://pretty-chitty.b-cdn.net/indonesia/node.c41ce6fdffc934c2e4e8.js"
+  "webEntry": "https://pretty-chitty.b-cdn.net/indonesia/game.eb6422559912bd4f4f2e.js",
+  "nodeEntry": "https://pretty-chitty.b-cdn.net/indonesia/node.8a78adef2920e5e279a1.js"
 }
